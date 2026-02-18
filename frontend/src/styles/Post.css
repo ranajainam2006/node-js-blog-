@@ -1,0 +1,238 @@
+/* ===================== POSTS LISTING ===================== */
+.blog-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.blog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.blog-header>div {
+    flex: 1;
+    min-width: 200px;
+}
+
+.back-link {
+    display: inline-block;
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: 600;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.back-link:hover {
+    color: #1d4ed8;
+    margin-left: -5px;
+}
+
+.category-posts-count {
+    color: #6b7280;
+    margin-top: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.blog-header h1 {
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.blog-header .btn {
+    padding: 12px 24px;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.post-card {
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--border-color);
+}
+
+.post-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-6px);
+}
+
+.post-card-header {
+    padding: 20px;
+    background: linear-gradient(135deg, var(--secondary-color) 0%, #1d4ed8 100%);
+    color: white;
+}
+
+.post-title {
+    margin: 0 0 10px 0;
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+.post-category {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.post-meta {
+    display: flex;
+    gap: 16px;
+    padding: 12px 20px;
+    background: var(--light-gray);
+    border-bottom: 1px solid var(--border-color);
+    font-size: 0.85rem;
+    color: #6b7280;
+    flex-wrap: wrap;
+}
+
+.post-date,
+.post-author {
+    font-weight: 500;
+}
+
+.post-content-preview {
+    padding: 16px 20px;
+    flex-grow: 1;
+    color: #4b5563;
+    line-height: 1.5;
+    font-size: 0.95rem;
+    text-align: left;
+}
+
+.post-actions {
+    display: flex;
+    gap: 8px;
+    padding: 16px 20px;
+    background: var(--light-gray);
+    border-top: 1px solid var(--border-color);
+}
+
+.post-actions .btn {
+    flex: 1;
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+.btn-sm.btn-info {
+    background: var(--secondary-color);
+    color: white;
+}
+
+.btn-sm.btn-info:hover {
+    background: #1d4ed8;
+    box-shadow: var(--shadow-sm);
+}
+
+.btn-sm.btn-danger {
+    background: #ef4444;
+    color: white;
+}
+
+.btn-sm.btn-danger:hover {
+    background: #dc2626;
+    box-shadow: var(--shadow-sm);
+}
+
+.no-posts {
+    text-align: center;
+    padding: 80px 20px;
+    background: var(--white);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    margin-top: 30px;
+}
+
+.no-posts p {
+    font-size: 1.1rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+.no-posts a {
+    color: var(--secondary-color);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.no-posts a:hover {
+    text-decoration: underline;
+}
+
+.loading-spinner {
+    text-align: center;
+    padding: 60px 20px;
+    color: #6b7280;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .blog-container {
+        padding: 20px;
+    }
+
+    .blog-header {
+        flex-direction: column;
+        margin-bottom: 30px;
+    }
+
+    .blog-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .blog-header .btn {
+        width: 100%;
+    }
+
+    .posts-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .post-actions {
+        flex-direction: column;
+    }
+
+    .post-actions .btn {
+        width: 100%;
+    }
+}
